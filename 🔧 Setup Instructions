@@ -1,0 +1,67 @@
+Step 1: Assemble Hardware
+1.Build the robot chassis according to your design
+2.Install servos in each leg joint
+3.Wire servos according to pin configuration table
+
+IMPORTANT: Connect common ground between Arduino and servo power supply
+
+Step 2: Power Supply Setup
+Arduino USB    → 5V (for logic)
+External Power → 5V-6V, 5A (for servos)
+Common Ground  → Connect Arduino GND to power supply GND
+
+Step 3: Calibration
+1.Set all servos to 90° position
+2.Attach servo horns at 90° with legs in neutral position
+3.Adjust leg lengths in code if needed
+
+Step 4: Initial Test
+1.Upload code
+2.Open Serial Monitor (115200 baud)
+Robot should perform demo sequence
+
+🔍 Troubleshooting
+I.Servos not moving
+1.Check power supply (needs 5A minimum for 12 servos)
+2.Verify common ground connection
+3.Test each servo individually
+
+II.Robot unstable
+1.Adjust walk_height parameter (try -40 to -30)
+2.Reduce step_length to 25 for smaller steps
+3.Increase delay between steps
+
+III.Legs move wrong direction
+1.Verify leg assignments in servo_pin array
+2.Check polar_to_servo() mapping for your orientation
+
+IV.Jerky movement
+1.Reduce move_speed to 0.5
+2.Increase timer interval to 30ms
+3.Check power supply stability
+
+📊 Performance Metrics
+Walking Speed: ~5 cm/sec (adjustable)
+Step Length: 35mm (configurable)
+Turning Rate: ~15° per step
+Control Frequency: 50Hz (20ms timer)
+Power Consumption: 2-4A typical, 5A peak
+
+🚧 Future Improvements
+Bluetooth/RC control integration
+Obstacle avoidance with ultrasonic sensors
+Gait pattern selection (walk, trot, crawl)
+Body leveling on uneven terrain
+Smartphone app control
+Gesture/voice control
+
+🤝 Contributing
+Contributions are welcome! Please:
+Fork the repository
+Create a feature branch
+Commit your changes
+Push to the branch
+Open a Pull Request
+
+📝 License
+This project is licensed under the MIT License - see the LICENSE file for details.
