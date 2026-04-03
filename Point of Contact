@@ -1,0 +1,16 @@
+Author: Phani Sairam Devarakonda
+GitHub: PSDWTF
+Email: phanisairam02@gmail.com
+Project Link: github.com/PSDWTF/quadruped-robot-spider
+
+🙏 Acknowledgments
+->Inverse kinematics inspired by Phoenix Robot
+->Special thanks to the Arduino community
+->Servo control techniques from FlexiTimer2 library
+
+⚠️ Safety Notes
+-Always power servos from external supply, not Arduino 5V pin
+-Keep fingers away from moving parts during operation
+-Disconnect power when adjusting mechanics
+-Use current-limiting resistors for signal lines
+-Ensure battery is properly charged before use
